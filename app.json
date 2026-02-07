@@ -4,6 +4,11 @@
       "eas": {
         "projectId": "dbfa89f7-e188-4e74-beb8-6c7c20d25137"
       }
-    }
+    },
+    "android": {
+      "package": "com.lukwago.fleet-diesel-management",
+      "versionCode": 1
+    },
+    "owner": "lukwago"
   }
 }
