@@ -1,34 +1,8 @@
 {
   "expo": {
-    "name": "Fleet-Diesel-Management",
-    "slug": "Fleet-Diesel-Management",
-    "version": "1.0.0",
-    "orientation": "portrait",
-    "icon": "./assets/icon.png",
-    "userInterfaceStyle": "light",
-    "newArchEnabled": true,
-    "splash": {
-      "image": "./assets/splash-icon.png",
-      "resizeMode": "contain",
-      "backgroundColor": "#ffffff"
-    },
-    "ios": {
-      "supportsTablet": true
-    },
-    "android": {
-      "adaptiveIcon": {
-        "foregroundImage": "./assets/adaptive-icon.png",
-        "backgroundColor": "#ffffff"
-      },
-      "edgeToEdgeEnabled": true,
-      "package": "com.lukwago.FleetDieselManagement"
-    },
-    "web": {
-      "favicon": "./assets/favicon.png"
-    },
     "extra": {
       "eas": {
-        "projectId": "d2b84836-f5a8-4406-9aa6-c79cb9e8ffa8"
+        "projectId": "dbfa89f7-e188-4e74-beb8-6c7c20d25137"
       }
     }
   }
